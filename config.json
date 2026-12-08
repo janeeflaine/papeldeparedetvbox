@@ -1,4 +1,7 @@
 {
   "version": 2,
-  "wallpaper_url": "https://raw.githubusercontent.com/janeeflaine/papeldeparedetvbox/main/wallpaper.jpg"
+  "wallpaper_url": "https://raw.githubusercontent.com/janeeflaine/papeldeparedetvbox/main/wallpaper.jpg",
+  "launcher_version": 2,
+  "launcher_version_name": "2.0.0",
+  "launcher_url": "https://raw.githubusercontent.com/janeeflaine/papeldeparedetvbox/main/tvbox-launcher.apk"
 }
